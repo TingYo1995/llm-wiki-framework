@@ -71,8 +71,8 @@ skills/llm-wiki/
 ### 安裝
 
 ```bash
-git clone https://github.com/TingYo1995/llm-wiki-skill.git
-ln -s "$PWD/llm-wiki-skill/skills/llm-wiki" ~/.claude/skills/llm-wiki
+git clone https://github.com/TingYo1995/llm-wiki-framework.git
+ln -s "$PWD/llm-wiki-framework/skills/llm-wiki" ~/.claude/skills/llm-wiki
 ```
 
 請用符號連結安裝；若要複製資料夾，使用 `cp -RL`，讓 `references/framework.md` 一併複製實體檔案。
