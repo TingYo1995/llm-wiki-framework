@@ -52,6 +52,7 @@ flowchart LR
 |---|---|
 | [docs/architecture.md](docs/architecture.md) | **架構設計**：背景、新舊架構差異、PageIndex 層 vs Wiki 層、生命週期、設計決策、支援格式 |
 | [docs/framework.md](docs/framework.md) | **操作規格**：名詞、不變式、四種操作的步驟、Query「不夠」的判斷（C1–C5）、建樹條件、Lint L1–L5 |
+| [docs/known-issues.md](docs/known-issues.md) | **已知問題與改進提案**：規格與實作不一致、架構漏洞、wiki 冗長對策（紀錄用，尚未處理） |
 
 ## 參考實作：Claude Code skill
 
